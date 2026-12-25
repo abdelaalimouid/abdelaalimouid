@@ -11,6 +11,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-      - run: python3 tools/make_stars.py --commit
+      # a run started by hand always redraws
+      - run: python3 tools/make_stars.py --commit ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
