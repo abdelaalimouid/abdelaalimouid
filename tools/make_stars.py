@@ -1,9 +1,9 @@
 """Draw the stars of a repository over time: assets/stars-{light,dark}.svg, and -small versions for phones.
 
 Usage: GITHUB_TOKEN=... python3 tools/make_stars.py [--history] [--force] [--commit]      (standard library only)
-.github/workflows/stars.yml runs it every day. assets/stars.json holds the total at the end of each day it changed: a
-workflow's token may read the total of another repository, but not when each star was given. The pictures change when the
-total does, and at least once a week.
+.github/workflows/stars.yml runs it every three hours. assets/stars.json holds the total at the end of each day it
+changed: a workflow's token may read the total of another repository, but not when each star was given. The pictures
+change when the total does, and at least once a week.
 --history rebuilds stars.json from the real dates, which needs the token of the repository's owner.
 --force   redraws even if nothing changed.
 --commit  saves the files through GitHub's API, which signs the commit.

@@ -1,7 +1,8 @@
 name: Star plot
 on:
   schedule:
-    - cron: "23 5 * * *"
+    # GitHub can skip a scheduled run, so try often: nothing is saved unless the total changed
+    - cron: "23 */3 * * *"
   workflow_dispatch:
 permissions:
   contents: write
