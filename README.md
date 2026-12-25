@@ -1,23 +1,19 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Abdelaali Mouid. ML engineer. AI systems that show their evidence: agents that check their own results." width="100%">
-</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/banner-small.jpg"><img src="assets/banner.jpg" alt="Abdelaali Mouid. I build AI agents that check their own work. Behind the text, a satellite image of the Sebou river reaching the Atlantic in Morocco." width="100%"></picture>
 
-### qgis-agent
+ML engineer at Groupe Managem and Master 2 student in Data and AI at INPT, Rabat. [LinkedIn](https://www.linkedin.com/in/abdelaalimouid)
 
-[![stars](https://img.shields.io/github/stars/abdelaalimouid/qgis-agent?style=flat&label=stars&color=555)](https://github.com/abdelaalimouid/qgis-agent/stargazers) [![release](https://img.shields.io/github/v/release/abdelaalimouid/qgis-agent?style=flat&label=release&color=555)](https://github.com/abdelaalimouid/qgis-agent/releases/latest)
+### tellgis
 
-An open-source skill that makes AI coding agents work in QGIS like careful analysts, and check every result before handing it over. Works with Claude Code and Codex.
+**Ask for the map. Get one you can trust.** An AI agent does your QGIS work from a plain request, and every job is checked for the mistakes that never show an error. Open source, for Claude Code and Codex. [See the project](https://github.com/abdelaalimouid/tellgis) or [try the website](https://abdelaalimouid.github.io/tellgis/).
 
-<a href="https://github.com/abdelaalimouid/qgis-agent"><img src="https://raw.githubusercontent.com/abdelaalimouid/qgis-agent/main/docs/demo.gif" alt="qgis-agent demo: a plain request turned into a plan, an NDVI map, class areas and checks" width="100%"></a>
+<a href="https://abdelaalimouid.github.io/tellgis/#wrong"><img src="https://raw.githubusercontent.com/abdelaalimouid/tellgis/main/docs/social-preview.png" alt="Two land cover maps of the same place. One of them shows towns that don't exist. Click to play." width="100%"></a>
+
+<a href="https://github.com/abdelaalimouid/tellgis"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stars-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/stars-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stars-dark.svg"><img src="assets/stars-light.svg" alt="Stars on tellgis over time" width="100%"></picture></a>
 
 ### Selected work
 
-<a href="https://github.com/abdelaalimouid/trustloop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-trustloop-dark.svg"><img src="assets/card-trustloop-light.svg" alt="TrustLoop" width="49%"></picture></a> <a href="https://github.com/abdelaalimouid/Gantry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gantry-dark.svg"><img src="assets/card-gantry-light.svg" alt="Gantry" width="49%"></picture></a>
-<a href="https://github.com/abdelaalimouid/apu-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apu-guard-dark.svg"><img src="assets/card-apu-guard-light.svg" alt="APU-Guard" width="49%"></picture></a> <a href="https://github.com/abdelaalimouid/pramaana"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pramaana-dark.svg"><img src="assets/card-pramaana-light.svg" alt="PRAMAANA" width="49%"></picture></a>
+<a href="https://github.com/abdelaalimouid/trustloop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-trustloop-dark.svg"><img src="assets/card-trustloop-light.svg" alt="TrustLoop: support intelligence with a traceable path from ticket to decision" width="423"></picture></a><a href="https://github.com/abdelaalimouid/Gantry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gantry-dark.svg"><img src="assets/card-gantry-light.svg" alt="Gantry: a digital twin that predicts industrial failures with an agent swarm" width="423"></picture></a><a href="https://github.com/abdelaalimouid/apu-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apu-guard-dark.svg"><img src="assets/card-apu-guard-light.svg" alt="APU-Guard: streaming failure detection for a metro air compressor" width="423"></picture></a><a href="https://github.com/abdelaalimouid/pramaana"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pramaana-dark.svg"><img src="assets/card-pramaana-light.svg" alt="PRAMAANA: healthcare reasoning where every answer has a confidence interval and a citation" width="423"></picture></a>
 
 ### Now
 
 Studying how AI agents fail silently on satellite data, and what 25 years of satellite records say about Morocco's oases.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-abdelaalimouid-555?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelaalimouid) [![website](https://img.shields.io/badge/website-qgis--agent-555?style=flat)](https://abdelaalimouid.github.io/qgis-agent/) [![total stars](https://img.shields.io/github/stars/abdelaalimouid?affiliations=OWNER&style=flat&label=total%20stars&color=555)](https://github.com/abdelaalimouid?tab=repositories&sort=stargazers)

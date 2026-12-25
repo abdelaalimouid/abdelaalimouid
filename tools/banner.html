@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><!-- assets/banner.jpg: this page at 860 x 215, scale 2. assets/banner-small.jpg: at 430 x 230. sebou.jpg comes from make_pictures.py -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600&family=Archivo:wght@450&display=block" rel="stylesheet">
+<style>
+body { margin: 0; width: 860px; height: 215px; overflow: hidden; background: url(sebou.jpg) 0 0 / 860px 215px; color: #fff; font-family: Archivo, sans-serif; position: relative; }
+body::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,28,58,.72), rgba(14,28,58,.5) 36%, rgba(14,28,58,0) 52%); }
+div { position: absolute; left: 32px; top: 50%; transform: translateY(-54%); }
+h1 { font: 600 44px/1 Archivo; font-stretch: 112%; letter-spacing: -.8px; margin: 0 0 14px; }
+p { font: 450 18px/1.4 Archivo; margin: 0; }
+small { position: absolute; left: 32px; bottom: 14px; font: 450 10.5px Archivo; color: #d5def0; }
+@media (max-width: 500px) {
+  body { width: 430px; height: 230px; background: url(sebou.jpg) -430px 0 / 920px 230px; }
+  body::before { background: linear-gradient(0deg, rgba(14,28,58,0) 20%, rgba(14,28,58,.78) 78%); }
+  div { left: 22px; top: 22px; transform: none; } h1 { font-size: 40px; margin-bottom: 10px; } p { font-size: 20px; }
+  small { left: auto; right: 12px; bottom: 9px; font-size: 11px; color: #fff; text-shadow: 0 0 4px #0e1c3a, 0 0 4px #0e1c3a; }
+}
+</style>
+<div><h1>Abdelaali Mouid</h1><p>I build AI agents that check<br>their own work.</p></div>
+<small>Sebou river, Morocco. Copernicus Sentinel-2, 25 May 2026</small>

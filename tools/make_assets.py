@@ -1,89 +1,77 @@
-"""Draw the profile's header banner and project cards as SVG, in a light and a dark version.
+"""Draw the four project cards as SVG, light and dark: python3 tools/make_assets.py  ->  assets/card-*.svg
 
-Run from the repo root: python3 tools/make_assets.py  ->  assets/*.svg
-The mosaic in the header is a small vegetation-index-style grid (a green valley across bare ground),
-a nod to the Earth-observation work. Everything is plain SVG text and shapes, no external fonts.
+Each card has a small drawing of what the project does. Plain SVG, no external fonts.
 """
-import math
 import os
-import random
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "assets")
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets")
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-THEMES = {
-    "light": {"fg": "#1f2328", "muted": "#59636e", "line": "#d1d9e0",
-              "ramp": ["#e3d9c6", "#d4c7a6", "#b9c08a", "#8fb06c", "#5f9653", "#3b7a42", "#25603a"]},
-    "dark": {"fg": "#f0f6fc", "muted": "#9198a1", "line": "#3d444d",
-             "ramp": ["#3a352c", "#4d4634", "#58603f", "#5f7c47", "#5c9353", "#4fa35e", "#43b06a"]},
-}
+THEMES = {"light": {"fg": "#1f2328", "muted": "#59636e", "line": "#d1d9e0", "tint": "#f3f6f6", "a": "#008a7a", "b": "#b4552f"},
+          "dark": {"fg": "#f0f6fc", "muted": "#9198a1", "line": "#3d444d", "tint": "#151b23", "a": "#2fb8a4", "b": "#e0855c"}}
+
+
+def trustloop(c):
+    """A ticket, the steps that lead from it, and the decision, all linked."""
+    way = "M30 34H62V76H94V48H118"
+    return (f'<path d="{way}" fill="none" stroke="{c["muted"]}" stroke-width="2"/>'
+            f'<rect x="16" y="24" width="28" height="20" rx="3" fill="{c["tint"]}" stroke="{c["muted"]}" stroke-width="2"/>'
+            f'<path d="M22 31h16M22 37h10" stroke="{c["muted"]}" stroke-width="2"/>'
+            + "".join(f'<circle cx="{x}" cy="{y}" r="6" fill="{c["tint"]}" stroke="{c["a"]}" stroke-width="2.5"/>' for x, y in ((62, 56), (78, 76), (94, 60)))
+            + f'<circle cx="122" cy="48" r="11" fill="{c["a"]}"/><path d="M117 48l4 4 7-8" fill="none" stroke="{c["tint"]}" stroke-width="2.5"/>')
+
+
+def gantry(c):
+    """A gantry crane and its digital twin."""
+    crane = "M0 60V14H64V60M-8 14H72M22 14V34M16 34h12v12H16z"
+    return (f'<path transform="translate(52 30)" d="{crane}" fill="none" stroke="{c["a"]}" stroke-width="2" stroke-dasharray="4 4"/>'
+            f'<path transform="translate(32 16)" d="{crane}" fill="none" stroke="{c["fg"]}" stroke-width="2.5"/>')
+
+
+def apu_guard(c):
+    """Air pressure cycles, and the moment one goes wrong."""
+    good = "M10 66L24 32L34 66L48 32L58 66L72 32"
+    return (f'<path d="{good}" fill="none" stroke="{c["a"]}" stroke-width="2.5" stroke-linejoin="round"/>'
+            f'<path d="M72 32L80 60L92 52L104 74L132 80" fill="none" stroke="{c["b"]}" stroke-width="2.5" stroke-linejoin="round"/>'
+            f'<circle cx="80" cy="60" r="10" fill="none" stroke="{c["b"]}" stroke-width="2"/>')
+
+
+def pramaana(c):
+    """Estimates with their confidence intervals."""
+    rows = ((22, 40, 74, 58), (42, 62, 118, 92), (62, 52, 96, 72), (82, 74, 126, 104))
+    return (f'<path d="M50 10V94" stroke="{c["muted"]}" stroke-width="1.5" stroke-dasharray="5 4"/>'
+            + "".join(f'<path d="M{a} {y}H{b}" stroke="{c["a"]}" stroke-width="2.5"/><circle cx="{m}" cy="{y}" r="5" fill="{c["a"]}"/>' for y, a, b, m in rows))
+
+
 CARDS = [
-    ("trustloop", "TrustLoop", ["Support intelligence with a traceable path", "from ticket to decision."],
-     "3rd of about 300, Hack-Nation Global AI Hackathon"),
-    ("gantry", "Gantry", ["A digital twin that predicts industrial", "failures with an agent swarm."],
-     "Elastic Agent Builder Hackathon 2026"),
-    ("apu-guard", "APU-Guard", ["Streaming failure detection for a metro", "air compressor, built as a full MLOps system."],
-     "Kafka, Spark, MLflow, Kubernetes"),
-    ("pramaana", "PRAMAANA", ["Healthcare reasoning where every recommendation", "carries a confidence interval and a citation."],
-     "Hack-Nation, Databricks track"),
+    ("trustloop", "TrustLoop", ["Support intelligence with a", "traceable path from ticket", "to decision."],
+     "3rd of about 300, Hack-Nation", trustloop),
+    ("gantry", "Gantry", ["A digital twin that predicts", "industrial failures with", "an agent swarm."],
+     "Elastic Agent Builder Hackathon", gantry),
+    ("apu-guard", "APU-Guard", ["Streaming failure detection", "for a metro air compressor,", "as a full MLOps system."],
+     "Kafka, Spark, MLflow, Kubernetes", apu_guard),
+    ("pramaana", "PRAMAANA", ["Healthcare reasoning where", "every answer has a confidence", "interval and a citation."],
+     "Hack-Nation, Databricks track", pramaana),
 ]
 
 
-def esc(s):
-    return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-
-
-def mosaic(t, x0, y0, cols=14, rows=7, size=20, gap=4):
-    rnd = random.Random(7)
-    ramp = THEMES[t]["ramp"]
-    cells = []
-    for r in range(rows):
-        for c in range(cols):
-            # a green band running diagonally, like an oasis along a river, with some noise
-            d = abs((c - 2.2) - 1.55 * (r - 0.5) * 0.9 - 3.2) / 3.0
-            v = max(0.0, 1.0 - d) * 0.85 + rnd.random() * 0.3
-            if (c, r) in {(11, 1), (12, 1), (11, 2), (12, 2)}:   # a new square farm, like the ones seen from orbit
-                v = 1.0
-            i = min(len(ramp) - 1, int(v * (len(ramp) - 1) + 0.5))
-            cells.append(f'<rect x="{x0 + c * (size + gap)}" y="{y0 + r * (size + gap)}" width="{size}" '
-                         f'height="{size}" rx="3" fill="{ramp[i]}"/>')
-    return "\n  ".join(cells)
-
-
-def header(t):
-    th = THEMES[t]
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img"
-  aria-label="Abdelaali Mouid. ML engineer. AI systems that show their evidence.">
-  <text x="0" y="66" font-family="{FONT}" font-size="40" font-weight="600" fill="{th['fg']}">Abdelaali Mouid</text>
-  <text x="0" y="106" font-family="{FONT}" font-size="18" fill="{th['muted']}">ML engineer at Groupe Managem · Master 2 Data &amp; AI, INPT Rabat</text>
-  <text x="0" y="140" font-family="{FONT}" font-size="18" fill="{th['fg']}">AI systems that show their evidence: agents that check their own results.</text>
-  {mosaic(t, 664, 16)}
-  <line x1="0" y1="196" x2="1000" y2="196" stroke="{th['line']}" stroke-width="1"/>
-</svg>
-"""
-
-
-def card(t, name, lines, foot):
-    th = THEMES[t]
-    body = "\n  ".join(f'<text x="24" y="{78 + i * 24}" font-family="{FONT}" font-size="15" fill="{th["muted"]}">{esc(l)}</text>'
-                       for i, l in enumerate(lines))
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-label="{esc(name)}: {esc(' '.join(lines))}">
-  <rect x="0.5" y="0.5" width="479" height="167" rx="10" fill="none" stroke="{th['line']}"/>
-  <text x="24" y="44" font-family="{FONT}" font-size="20" font-weight="600" fill="{th['fg']}">{esc(name)}</text>
+def card(c, side, name, lines, foot, drawing):
+    # two cards make one 846-pixel row: the gap between them is inside the pictures
+    write = lambda y, s, size, fill, more="": (f'<text x="172" y="{y}" font-family="{FONT}" font-size="{size}" '   # noqa: E731
+                                               f'fill="{fill}" {more}>{s}</text>')
+    body = "\n  ".join(write(66 + i * 22, s, 16, c["muted"]) for i, s in enumerate(lines))
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="423" height="178" viewBox="{-6 * side} 0 423 178" role="img" aria-label="{name}: {' '.join(lines)}">
+  <path d="M10 .5H148V163.500H10A9.500 9.500 0 0 1 .5 154V10A9.500 9.500 0 0 1 10 .5Z" fill="{c['tint']}"/>
+  <rect x=".5" y=".5" width="416" height="163" rx="9.500" fill="none" stroke="{c['line']}"/>
+  <g transform="translate(4 30)">{drawing(c)}</g>
+  {write(38, name, 20, c['fg'], 'font-weight="600"')}
   {body}
-  <text x="24" y="146" font-family="{FONT}" font-size="13" fill="{th['muted']}">{esc(foot)}</text>
+  {write(144, foot, 13, c['fg'])}
 </svg>
 """
-
-
-def main():
-    os.makedirs(OUT, exist_ok=True)
-    for t in THEMES:
-        open(os.path.join(OUT, f"header-{t}.svg"), "w").write(header(t))
-        for slug, name, lines, foot in CARDS:
-            open(os.path.join(OUT, f"card-{slug}-{t}.svg"), "w").write(card(t, name, lines, foot))
-    print(sorted(os.listdir(OUT)))
 
 
 if __name__ == "__main__":
-    main()
+    for theme, c in THEMES.items():
+        for i, (slug, *rest) in enumerate(CARDS):
+            with open(os.path.join(OUT, f"card-{slug}-{theme}.svg"), "w") as f:
+                f.write(card(c, i % 2, *rest))

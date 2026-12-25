@@ -1,0 +1,16 @@
+name: Star plot
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/make_stars.py --commit
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

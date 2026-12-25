@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-label="PRAMAANA: Healthcare reasoning where every recommendation carries a confidence interval and a citation.">
-  <rect x="0.5" y="0.5" width="479" height="167" rx="10" fill="none" stroke="#d1d9e0"/>
-  <text x="24" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#1f2328">PRAMAANA</text>
-  <text x="24" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">Healthcare reasoning where every recommendation</text>
-  <text x="24" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#59636e">carries a confidence interval and a citation.</text>
-  <text x="24" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">Hack-Nation, Databricks track</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="178" viewBox="-6 0 423 178" role="img" aria-label="PRAMAANA: Healthcare reasoning where every answer has a confidence interval and a citation.">
+  <path d="M10 .5H148V163.500H10A9.500 9.500 0 0 1 .5 154V10A9.500 9.500 0 0 1 10 .5Z" fill="#f3f6f6"/>
+  <rect x=".5" y=".5" width="416" height="163" rx="9.500" fill="none" stroke="#d1d9e0"/>
+  <g transform="translate(4 30)"><path d="M50 10V94" stroke="#59636e" stroke-width="1.5" stroke-dasharray="5 4"/><path d="M40 22H74" stroke="#008a7a" stroke-width="2.5"/><circle cx="58" cy="22" r="5" fill="#008a7a"/><path d="M62 42H118" stroke="#008a7a" stroke-width="2.5"/><circle cx="92" cy="42" r="5" fill="#008a7a"/><path d="M52 62H96" stroke="#008a7a" stroke-width="2.5"/><circle cx="72" cy="62" r="5" fill="#008a7a"/><path d="M74 82H126" stroke="#008a7a" stroke-width="2.5"/><circle cx="104" cy="82" r="5" fill="#008a7a"/></g>
+  <text x="172" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#1f2328" font-weight="600">PRAMAANA</text>
+  <text x="172" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#59636e" >Healthcare reasoning where</text>
+  <text x="172" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#59636e" >every answer has a confidence</text>
+  <text x="172" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#59636e" >interval and a citation.</text>
+  <text x="172" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" >Hack-Nation, Databricks track</text>
 </svg>

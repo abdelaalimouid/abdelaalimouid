@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-label="Gantry: A digital twin that predicts industrial failures with an agent swarm.">
-  <rect x="0.5" y="0.5" width="479" height="167" rx="10" fill="none" stroke="#3d444d"/>
-  <text x="24" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#f0f6fc">Gantry</text>
-  <text x="24" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9198a1">A digital twin that predicts industrial</text>
-  <text x="24" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9198a1">failures with an agent swarm.</text>
-  <text x="24" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">Elastic Agent Builder Hackathon 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="423" height="178" viewBox="-6 0 423 178" role="img" aria-label="Gantry: A digital twin that predicts industrial failures with an agent swarm.">
+  <path d="M10 .5H148V163.500H10A9.500 9.500 0 0 1 .5 154V10A9.500 9.500 0 0 1 10 .5Z" fill="#151b23"/>
+  <rect x=".5" y=".5" width="416" height="163" rx="9.500" fill="none" stroke="#3d444d"/>
+  <g transform="translate(4 30)"><path transform="translate(52 30)" d="M0 60V14H64V60M-8 14H72M22 14V34M16 34h12v12H16z" fill="none" stroke="#2fb8a4" stroke-width="2" stroke-dasharray="4 4"/><path transform="translate(32 16)" d="M0 60V14H64V60M-8 14H72M22 14V34M16 34h12v12H16z" fill="none" stroke="#f0f6fc" stroke-width="2.5"/></g>
+  <text x="172" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#f0f6fc" font-weight="600">Gantry</text>
+  <text x="172" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9198a1" >A digital twin that predicts</text>
+  <text x="172" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9198a1" >industrial failures with</text>
+  <text x="172" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9198a1" >an agent swarm.</text>
+  <text x="172" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#f0f6fc" >Elastic Agent Builder Hackathon</text>
 </svg>
