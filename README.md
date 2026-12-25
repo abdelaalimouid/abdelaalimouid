@@ -8,7 +8,7 @@ ML engineer at Groupe Managem and Master 2 student in Data and AI at INPT, Rabat
 
 <a href="https://abdelaalimouid.github.io/tellgis/#wrong"><img src="https://raw.githubusercontent.com/abdelaalimouid/tellgis/main/docs/social-preview.png" alt="Two land cover maps of the same place. One of them shows towns that don't exist. Click to play." width="100%"></a>
 
-<a href="https://github.com/abdelaalimouid/tellgis"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stars-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/stars-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stars-dark.svg"><img src="assets/stars-light.svg" alt="Stars on tellgis over time" width="100%"></picture></a>
+<a href="https://github.com/abdelaalimouid/tellgis"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdelaalimouid/tellgis/stars/stars-small-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/abdelaalimouid/tellgis/stars/stars-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdelaalimouid/tellgis/stars/stars-dark.svg"><img src="https://raw.githubusercontent.com/abdelaalimouid/tellgis/stars/stars-light.svg" alt="Stars on tellgis over time" width="100%"></picture></a>
 
 ### Selected work
 
