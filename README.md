@@ -14,6 +14,8 @@ ML engineer at Groupe Managem and Master 2 student in Data and AI at INPT, Rabat
 
 <a href="https://github.com/abdelaalimouid/apu-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apu-guard-dark.svg"><img src="assets/card-apu-guard-light.svg" alt="APU-Guard: streaming failure detection for a metro air compressor" width="423"></picture></a>
 
+**3rd of about 300** at Hack-Nation's Global AI Hackathon, with TrustLoop, a support assistant.
+
 ### Now
 
 Studying how AI agents fail silently on satellite data, and what 25 years of satellite records say about Morocco's oases.
