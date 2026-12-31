@@ -1,4 +1,4 @@
-"""The banner's photo and the profile picture, from a real Sentinel-2 scene of the Sebou river near Kenitra, Morocco.
+"""The profile picture, from a real Sentinel-2 scene of the Sebou river near Kenitra, Morocco.
 
 Usage: python3 tools/make_pictures.py FOLDER_WITH_BANDS OUT_FOLDER    (needs numpy, rasterio, pillow)
 Scene S2C_T29SQU_20260525 (25 May 2026), 20 m bands. Contains modified Copernicus Sentinel data 2026.
