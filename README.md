@@ -20,17 +20,6 @@ Watches the sensors of a metro train's air compressor and raises the alarm when 
 
 <a href="https://github.com/abdelaalimouid/RealDoor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/realdoor-dark.svg"><img src="assets/realdoor-light.svg" alt="" width="116" align="left"></picture></a>
 
-**[RealDoor](https://github.com/abdelaalimouid/RealDoor)**<br>
-Prepares a housing application from your papers, and shows where on the page every figure came from. [Try it](https://real-door-frontend.vercel.app/)
-
-<br clear="left">
-
-<a href="https://github.com/abdelaalimouid/Transfer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/transfer-dark.svg"><img src="assets/transfer-light.svg" alt="" width="116" align="left"></picture></a>
-
-**[Transfer](https://github.com/abdelaalimouid/Transfer)**<br>
-You solved the Python exercise. Did you understand it? This gives you a new one, without hints. [Try it](https://openai-build-week-chi.vercel.app)
-
-<br clear="left">
 
 ### Elsewhere
 
